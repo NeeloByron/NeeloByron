@@ -1,11 +1,11 @@
-<h1 align="center">Hey, I'm Neelo Byron Nkhuna 👋</h1>
+<h1 align="center">Hey, I'm Neelo Byron Nkhuna </h1>
 
 <p align="center">
   <strong>Aspiring Software Developer</strong> · Building with JavaScript, HTML & CSS · Cloud-Aware · Self-Taught
 </p>
 
 <p align="center">
-  📍 Johannesburg, Gauteng, South Africa
+  Johannesburg, Gauteng, South Africa
 </p>
 
 <p align="center">
@@ -20,13 +20,13 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I'm a self-taught aspiring software developer building a solid foundation in frontend web development. Currently part of codeTribe mLab web and mobile development training.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages & Frontend**
 
@@ -44,7 +44,7 @@ I'm a self-taught aspiring software developer building a solid foundation in fro
 
 ---
 
-### ☁️ [Azure Certification Portfolio](https://github.com/NeeloByron/Azure-Certification-Portfolio)
+### [Azure Certification Portfolio](https://github.com/NeeloByron/Azure-Certification-Portfolio)
 Documented lab work covering my journey through Microsoft Azure certifications.
 
 Labs included: Entra ID & RBAC · Virtual Machines & VNets · Blob Storage · NSGs · Cost Management
@@ -53,7 +53,7 @@ Labs included: Entra ID & RBAC · Virtual Machines & VNets · Blob Storage · NS
 
 ---
 
-## 📜 Certifications
+## Certifications
 
 | Certification | Provider | Status |
 |---|---|---|
@@ -63,11 +63,11 @@ Labs included: Entra ID & RBAC · Virtual Machines & VNets · Blob Storage · NS
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 I'm open to junior developer opportunities, learnership programmes, and collaborations. If you're building something and need an extra pair of hands or just want to talk code reach out.
 
-📧 **byronnkhuna@gmail.com**
+**byronnkhuna@gmail.com**
 
 ---
 
