@@ -1,28 +1,32 @@
 <h1 align="center">Hey, I'm Neelo Byron Nkhuna </h1>
 
 <p align="center">
-  <strong>Junior Full-stack & Mobile Developer</strong> · React, React Native & Node.js · Azure Certified
+   <strong>Junior Full-stack & Mobile Developer</strong> 
+   · React, React Native & Node.js · Azure Certified
 </p>
 
-<p align="center">
-  Johannesburg / Polokwane, Gauteng, South Africa
-</p>
+<p align="center"> Johannesburg / Polokwane, Gauteng, South Africa</p>
 
 <p align="center">
   <a href="mailto:byronnkhuna@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-byronnkhuna%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" />
   </a>
+
   <a href="https://linkedin.com/in/neelo-nkhuna">
     <img src="https://img.shields.io/badge/LinkedIn-neelo--nkhuna-0077B5?style=flat&logo=linkedin&logoColor=white" />
   </a>
+
   <img src="https://komarev.com/ghpvc/?username=NeeloByron&color=3b82f6&style=flat&label=Profile+Views" />
 </p>
 
 ---
 
-## About Me
+#### About Me
 
-I'm a Junior Software Developer building full-stack web and cross-platform mobile applications. Currently advancing my skills through the **CodeTribe mLab** web and mobile development apprenticeship and **Umuzi's** Advanced Web Development program. I combine frontend architecture, backend API development and cloud infrastructure to build functional, scalable digital solutions.
+Junior Software Developer building full-stack web and cross-platform mobile applications.
+- **Training:** Web & mobile development at **CodeTribe mLab** and Advanced Web Development at **Umuzi**
+- **Focus:** Frontend architecture, backend API development, and cloud infrastructure
+
 ---
 
 ## Tech Stack
@@ -63,10 +67,10 @@ A mobile utility application designed for persistent list management on the go.
 * **Key Features:** Centralized state management, local data persistence for saved lists, and responsive mobile UI components.
 * **Stack:** React Native · Redux · JavaScript
 
-### [BrightSteps Homework Club Portal](https://github.com/NeeloByron)
-A community education management web app built to streamline tutoring and student practice.
-* **Key Features:** Parent request tracking, volunteer management with CSV export, interactive reading/spelling/maths modules, and automated WhatsApp link generation.
-* **Stack:** React · JavaScript · LocalStorage API · CSS3
+#### [Full-Stack Restaurant & Food Ordering App](https://github.com/NeeloByron)
+A cross-platform mobile ordering application with a dedicated administrative management dashboard.
+* **Key Features:** Category-based menu browsing, customizable meal options, protected checkout flow for registered users, order tracking, and an admin dashboard with analytics charts and menu CRUD controls.
+* **Stack:** React Native · Expo · Redux · Node.js · PostgreSQL
 
 ### [Azure Certification Portfolio](https://github.com/NeeloByron/Azure-Certification-Portfolio)
 Documented lab work covering my journey through Microsoft Azure administration and cloud architecture.
@@ -95,5 +99,5 @@ I'm open to **Junior Software Developer**, **Frontend/Full-Stack**, and **Cloud 
 ---
 
 <p align="center">
-  <em>Every commit is a step forward. Building solutions that matter.</em>
+  <em>Every commit is a step forward. Building solutions that matter. NB NKHUNA</em>
 </p>
