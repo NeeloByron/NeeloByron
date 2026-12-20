@@ -21,10 +21,10 @@
 
 ---
 
-#### About Me
+## About Me
 
 Junior Software Developer building full-stack web and cross-platform mobile applications.
-- **Training:** Web & mobile development at **CodeTribe mLab** and Advanced Web Development at **Umuzi**
+- **Training:** Web & mobile development at **CodeTribe mLab** and Advanced Web Development 
 - **Focus:** Frontend architecture, backend API development, and cloud infrastructure
 
 ---
