@@ -22,7 +22,7 @@
 
 ## About Me
 
-I'm a Junior Software Developer building full-stack web and cross-platform mobile applications. Currently advancing my skills through the **CodeTribe mLab** web and mobile development apprenticeship and **Umuzi's Advanced Web Development program. I combine frontend architecture, backend API development and cloud infrastructure to build functional, scalable digital solutions.
+I'm a Junior Software Developer building full-stack web and cross-platform mobile applications. Currently advancing my skills through the **CodeTribe mLab** web and mobile development apprenticeship and **Umuzi's** Advanced Web Development program. I combine frontend architecture, backend API development and cloud infrastructure to build functional, scalable digital solutions.
 ---
 
 ## Tech Stack
