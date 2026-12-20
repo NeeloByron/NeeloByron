@@ -7,18 +7,6 @@
 
 <p align="center"> Johannesburg / Polokwane, Gauteng, South Africa</p>
 
-<p align="center">
-  <a href="mailto:byronnkhuna@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-byronnkhuna%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" />
-  </a>
-
-  <a href="https://linkedin.com/in/neelo-nkhuna">
-    <img src="https://img.shields.io/badge/LinkedIn-neelo--nkhuna-0077B5?style=flat&logo=linkedin&logoColor=white" />
-  </a>
-
-  <img src="https://komarev.com/ghpvc/?username=NeeloByron&color=3b82f6&style=flat&label=Profile+Views" />
-</p>
-
 ---
 
 ## About Me
